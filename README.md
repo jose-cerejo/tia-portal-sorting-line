@@ -2,7 +2,7 @@
 
 PLC portfolio project: a box-sorting line that measures box height and sends tall boxes to the left and short boxes to the right. It runs on a simulated Siemens S7-1500 (PLCSIM) connected to the Factory I/O scene *Sorting by Height (Basic)*. A KTP700 Basic HMI is built in WinCC.
 
-▶ **Video demo:** see `media/` (or the LinkedIn post)
+▶ **Video demo:** [watch on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7536056413576519681/) (also in `media/`)
 
 ## What it shows
 
